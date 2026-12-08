@@ -1,6 +1,6 @@
 {
   "name": "sftpgo",
-  "engineVersion": "v0.21.11",
+  "engineVersion": "v0.21.12",
   "sdk": {
     "source": "go"
   },
